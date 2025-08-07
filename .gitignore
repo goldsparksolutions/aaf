@@ -1,0 +1,28 @@
+# C# / .NET build artifacts
+src/dotnet/**/bin/
+src/dotnet/**/obj/
+src/dotnet/**/*.user
+src/dotnet/.vs/
+src/dotnet/**/Debug/
+src/dotnet/**/Release/
+*.nupkg
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+*~
+*.swp
+*.swo
+.vscode/
+*.suo
+
+# Temporary files
+*.tmp
+*.temp
