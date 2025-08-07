@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageId>AAF.Core</PackageId>
+    <PackageVersion>1.1.5</PackageVersion>
+    <Authors>AAF Association</Authors>
+    <Company>Advanced Media Workflow Association</Company>
+    <Product>Advanced Authoring Format SDK</Product>
+    <Description>C# implementation of the Advanced Authoring Format (AAF) SDK</Description>
+    <PackageTags>aaf;multimedia;video;audio;metadata</PackageTags>
+    <PackageProjectUrl>https://github.com/goldsparksolutions/aaf</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/goldsparksolutions/aaf</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+  </ItemGroup>
+
+</Project>
